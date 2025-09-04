@@ -1,0 +1,63 @@
+[
+    {
+        "id": 1,
+        "nombre": "Gibson Les Paul",
+        "marca": "Gibson",
+        "tipo": "Guitarra eléctrica",
+        "precio": 1500,
+        "stock": 5,
+        "descripcion": "La icónica Gibson Les Paul, conocida por su tono cálido y sustain inigualable. Preferida en rock clásico y hard rock.",
+        "imagen": "img/Gibson.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Fender Stratocaster",
+        "marca": "Fender",
+        "tipo": "Guitarra eléctrica",
+        "precio": 1400,
+        "stock": 7,
+        "descripcion": "Una de las guitarras más versátiles del mundo, ideal para blues, rock y funk. Sonido brillante y definido.",
+        "imagen": "img/Stratocaster.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Ibanez RG",
+        "marca": "Ibanez",
+        "tipo": "Guitarra eléctrica",
+        "precio": 1200,
+        "stock": 10,
+        "descripcion": "Diseñada para velocidad y precisión. Preferida por guitarristas de metal y progresivo.",
+        "imagen": "img/Ibanez.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "PRS Custom 24",
+        "marca": "PRS",
+        "tipo": "Guitarra eléctrica",
+        "precio": 1600,
+        "stock": 4,
+        "descripcion": "La PRS Custom 24 combina elegancia, versatilidad y tono balanceado. Perfecta para estudio y escenario.",
+        "imagen": "img/prscustom24.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Jackson Soloist",
+        "marca": "Jackson",
+        "tipo": "Guitarra eléctrica",
+        "precio": 1100,
+        "stock": 6,
+        "descripcion": "Construida para velocidad y potencia. Ideal para shred y heavy metal.",
+        "imagen": "img/JacksonSoloist.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Yamaha Pacifica",
+        "marca": "Yamaha",
+        "tipo": "Guitarra eléctrica",
+        "precio": 900,
+        "stock": 8,
+        "descripcion": "Una guitarra confiable y accesible, perfecta para principiantes y músicos intermedios.",
+        "imagen": "img/YahamaPacifica.jpg"
+    }
+]
+
